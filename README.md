@@ -89,3 +89,11 @@ Interactive-Sales-Dashboard/
 ## Optional: Completing the Power BI Desktop `.pbix` Report
 
 Power BI Desktop `.pbix` files use a proprietary binary format and cannot be generated headlessly without manual GUI interaction (no fake `.pbix` file was created). To save a `.pbix` copy in Power BI Desktop, follow [`dashboard/DAX_Measures_and_Setup_Guide.md`](dashboard/DAX_Measures_and_Setup_Guide.md) using [`data/processed/cleaned_store_sales.csv`](data/processed/cleaned_store_sales.csv) and [`dashboard/navy_teal_theme.json`](dashboard/navy_teal_theme.json).
+
+
+## Complete Project Files
+
+The complete project files are available on Google Drive.
+
+[Click here to access the complete project files](https://drive.google.com/drive/folders/1GP6UZspuxv99LyQGwVHxL17vjt-v0Qru?usp=sharing)
+
